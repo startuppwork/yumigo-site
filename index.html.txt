@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yumigo – Find Your People, Join Your Vibe</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #6200ee;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    p.tagline {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    main {
+      padding: 2rem;
+      text-align: center;
+    }
+    .group-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .group-buttons a {
+      background-color: #6200ee;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    .group-buttons a:hover {
+      background-color: #3700b3;
+    }
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yumigo</h1>
+    <p class="tagline">Find Your People, Join Your Vibe</p>
+  </header>
+
+  <main>
+    <h2>Select Your Group</h2>
+    <div class="group-buttons">
+      <a href="https://tally.so/r/gossip-link" target="_blank">ChillFill (Gossip)</a>
+      <a href="https://tally.so/r/skillhub-link" target="_blank">SkillHub (Learn & Share)</a>
+      <a href="https://tally.so/r/triptribe-link" target="_blank">TripTribe (Trips)</a>
+      <a href="https://tally.so/r/customgroup-link" target="_blank">Custom Interest</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Yumigo. Built with ❤️ for college students.
+  </footer>
+</body>
+</html>
